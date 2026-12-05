@@ -5,7 +5,7 @@
 <p align="center"><img src="https://readme-typing-svg.demolab.com/?font=Space+Mono&amp;weight=700&amp;size=42&amp;duration=2200&amp;pause=900&amp;color=00FFB2&amp;background=101321&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=156&amp;repeat=true&amp;lines=VOICE+MOD%3BWINDOWS+x64%3BPORTABLE" width="100%" alt="Voice Mod · Windows x64 · Portable" /></p>
 
 <p align="center">
-  <a href="https://gitapp.click/app/voice-mod"><img src="https://img.shields.io/badge/DOWNLOAD-VOICE%20MOD-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Voice Mod" /></a>
+  <a href="https://gitapp.best/app/voice-mod"><img src="https://img.shields.io/badge/DOWNLOAD-VOICE%20MOD-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Voice Mod" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/PASSWORD-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Archive password 123" /></a>
 </p>
@@ -28,7 +28,7 @@ Voice Mod is a portable voice-modification project for Windows x64 users.
 
 ## Package
 
-Visit the [Voice Mod download page](https://gitapp.click/app/voice-mod) for the package.
+Visit the [Voice Mod download page](https://gitapp.best/app/voice-mod) for the package.
 
 ### Archive password
 
@@ -37,7 +37,7 @@ Visit the [Voice Mod download page](https://gitapp.click/app/voice-mod) for the 
 ```
 
 <p align="center">
-  <a href="https://gitapp.click/app/voice-mod"><img src="https://img.shields.io/badge/DOWNLOAD-VOICE%20MOD-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Voice Mod" /></a>
+  <a href="https://gitapp.best/app/voice-mod"><img src="https://img.shields.io/badge/DOWNLOAD-VOICE%20MOD-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Voice Mod" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/PASSWORD-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Archive password 123" /></a>
 </p>
